@@ -3,4 +3,4 @@
 3. [Installation](/tzyganu/UMC1.9/wiki/install)
 4. [Features](/tzyganu/UMC1.9/wiki/features)
 5. [Uninstall](/tzyganu/UMC1.9/wiki/uninstall)
-6. [Licence](/tzyganu/UMC1.9/wiki/licence)
+6. [License](/tzyganu/UMC1.9/wiki/license)

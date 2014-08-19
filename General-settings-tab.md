@@ -5,9 +5,9 @@ This tab contains the fields you need to fill in to define your module.
 <img src="http://i.imgur.com/oXZDTf7.png" alt="general tab" />
 
 You need to fill in the following fields:
-* **Namespace**: This is the folder name of your new extension. Your company name should go here. Use only letters and numbers. Start with a capital letter.
+* **Namespace**: This is the folder name of your new extension. Your company name should go here. Use only letters and numbers. Start with a capital letter. There are some words you cannot use as namespace. See the [Naming restrictions](naming-restrictions) section.
 * **Module name**: This is your extension/module name. It should be something meaningful and not very long.
-Try to use a noun in singular form. Start with a capital letter.
+Try to use a noun in singular form. Start with a capital letter. There are some words you cannot use as module name. See the [Naming restrictions](naming-restrictions) section.
 * **Code pool**: This is the code folder in which your extension will be installed. If you don't know what goes here, choose "local"
 * **Action**: This allows you to directly install the module you create on the current Magento instance, or create a zip with it and install it later. Although I haven't had any problems with installing the extension directly I don't recommend it. It requires write rights on all files and folders of your magento instance
 * **Version**: This is the version of the module.

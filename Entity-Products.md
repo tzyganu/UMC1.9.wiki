@@ -1,5 +1,5 @@
 # Entity Products
-This section allows you to link your entity in a many to many relation with the products products.  
+This section allows you to link your entity in a many to many relation with the products .  
 By choosing to have this relation, after installing the module you generate with UMC you will see for your entity, in the backend edit page a new tab called `Associated Products`. It looks very similar to the product tab on the category edit page.  
 
 <img src="http://i.imgur.com/9MIz2qb.png" alt="associated products" />

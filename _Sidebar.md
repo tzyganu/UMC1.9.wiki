@@ -16,7 +16,6 @@
     6. [Entity - Fields/Attribute](entity-attributes)
        1. [Attribute Types](attribute-types)
   6. [Entity Relations Tab](entity-relations-tab)
-    1. [Relation Types](relation-types)
   7. [Help Tab](help-tab)
   8. [Configuration](configuration)
   9. [Naming Restrictions](naming-restrictions)

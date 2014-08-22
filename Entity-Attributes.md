@@ -24,10 +24,14 @@ For each attribute you need to fill in the following values :
 * **Required** - Mark the attribute / field as being required. `image` and `file` attributes cannot be marked as required.
 * **Use WYSIWYG editor** - This option is available only for `textarea` attributes. If you set this to `Yes` then you will have a WYSIWYG editor for this field in the admin add/edit form of your entity.
 * **Show in admin grid** - You can choose to show your attribute as a column in the entity admin grid. Not all attributes are allowed in the grid. `File`, `Image` and `Textarea` are not allowed.
-* **Show in frontend**
-* **Show in widget**	
-* **Show in rss**	
-* **Options source**
-* **Attribute code for option source**
-* **Options in select**
-* **Default value**
+* **Show in frontend** - If you chose to create the frontend view files for your entity, this field will be available. If you select `Yes`, the value of the field will be displayed in the entity view page.
+* **Show in widget** - If you chose to create widgets for your entity, this field will be available. If you select `Yes`, the value of the field will be displayed in the view widget of the entity.
+* **Show in rss** - If you chose to create RSS feeds for your entity, this field will be available. If you select `Yes`, the value of the field will be displayed in the RSS feed.	
+* **Options source** - This field is available only for dropdown and multiselect attributes. This determines the options you will have in the attribute: 
+  * Manually defined - allows you to manually fill in the values in the `Options in select` field.
+  * Product attribute - it allows you to take the options already filled in for a product attribute. Useful if you need for example a color and you don't want to add your colors in 2 places.
+  * Category attribute - Same as for the product attribute. The only difference is that you can use a category attribute
+  * Customer attribute - Same as for the product attribute. The only difference is that you can use a customer attribute
+* **Attribute code for option source** - This is available for dropdown and multiselect attributes but not for attributes with a manually defined `Options source`. You need to fill in here the product/category/customer attribute code that will provide the options for your attribute
+* **Options in select** - This is available for the dropdown and multiselect attributes with a manually defined source. Just fill in the labels that should appear in the dropdown/multiselect
+* **Default value** - You can set a default value for each attribute type except `file` and `image`. On the add form of your entity you will see the these default values already filled in. For dropdown and multiselect attributes fill in one or more of the labels that you filled in in the `Options in select` field. All others will be ignored. For multiselect attributes, if you want 2 or more default values add them on separate lines.

@@ -21,12 +21,15 @@ Because the entity allows frontend listing and url rewrites you will see an url 
 
 For the Section entity, you will see similar screen to the category CRUD because it's a tree entity:
 
-<img scr="http://i.imgur.com/XkkpiRV.png" alt="section-edit" />
+<img src="http://i.imgur.com/XkkpiRV.png" alt="section-edit" />
 
 You will be able to select the associated articles to that section:  
 <img src="http://i.imgur.com/IWxYhJn.png" alt="section-articles" />
 
 You can choose to select associated products.  
-
 <img src="http://i.imgur.com/ccNwEjv.png" alt="section products" />
+
+...and with the categories
+
+<img src="http://i.imgur.com/iGTaD2K.png" alt="section categories" />
 

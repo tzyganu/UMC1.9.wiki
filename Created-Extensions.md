@@ -11,4 +11,4 @@ You will find it in `var/modulecreator/package/[Namespace]_[Module]/uninstall.sq
 Run those queries on your database.  Add a table prefix if you have one.  
 There is also a file that contains the names of all the files of the extension.  
 You can easily create a script to remove them or do it manually.  
-`var/modulecreator/package/[Namespace]_[Module]/files.txt`
+`var/modulecreator/package/[Namespace]_[Module]/files.log`

@@ -44,3 +44,7 @@ If you edit a product or a category you will see the related entities (articles 
 When adding an article, because the author is a parent entity of the article you will see a dropdown with all the available authors to select for your article:
 
 <img src="http://i.imgur.com/hV8z09R.png" alt="article-author" />
+
+If you choose to make your entities searchable in the backend you can use the global search to look for them:
+
+<img src="http://i.imgur.com/u8Hpbjj.png" alt="global search" />

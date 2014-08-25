@@ -20,7 +20,7 @@
   8. [Naming Restrictions](naming-restrictions)
 6. [Created extensions](created-extensions)
 7. [Concept](concept)
-8. [Issues](issues)
+8. [Issues & Support](issues)
 9. [Release Notes](release-notes)
 10. [Uninstall](uninstall)
 11. [License](license)

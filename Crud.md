@@ -40,3 +40,7 @@ If you edit a product or a category you will see the related entities (articles 
 ***
 
 <img src="http://i.imgur.com/kSTQf8g.png" alt="product" /> 
+
+When adding an article, because the author is a parent entity of the article you will see a dropdown with all the available authors to select for your article:
+
+<img src="http://i.imgur.com/hV8z09R.png" alt="article-author" />

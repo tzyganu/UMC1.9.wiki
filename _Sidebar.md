@@ -18,7 +18,7 @@
   6. [Help Tab](help-tab)
   7. [Configuration](configuration)
   8. [Naming Restrictions](naming-restrictions)
-6. Created extensions (created-extensions)
+6. [Created extensions](created-extensions)
 7. [Concept](concept)
 8. [Issues](issues)
 9. [Release Notes](release-notes)

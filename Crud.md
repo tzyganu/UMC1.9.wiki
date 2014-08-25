@@ -33,3 +33,10 @@ You can choose to select associated products.
 
 <img src="http://i.imgur.com/iGTaD2K.png" alt="section categories" />
 
+The relation with products and categories work the other way around also.  
+If you edit a product or a category you will see the related entities (articles and sections in this example) in a separate tab.  
+
+<img src="http://i.imgur.com/fJwORIj.png" alt="category" />
+***
+
+<img src="http://i.imgur.com/kSTQf8g.png" alt="product" /> 

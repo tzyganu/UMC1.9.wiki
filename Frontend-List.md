@@ -1,9 +1,12 @@
 # Frontend List
 UMC allows you to place on fronend a link to your entity list pages in 3 places.  
 
-* **Footer links** - Near contact us:  <img src="http://i.imgur.com/l4cv2x7.png" alt="footer" />
-* **Top Links** - Near the my account link:  <img src="http://i.imgur.com/lbzcnrf.png" alt="top-links" />
-* **Category top menu** - <img src="http://i.imgur.com/GfAU0Al.png" alt="top menu" />
+* **Footer links** - Near contact us:  
+<img src="http://i.imgur.com/l4cv2x7.png" alt="footer" />
+* **Top Links** - Near the my account link:  
+<img src="http://i.imgur.com/lbzcnrf.png" alt="top-links" />
+* **Category top menu**  
+<img src="http://i.imgur.com/GfAU0Al.png" alt="top menu" />
 
 Clicking on one of these links will get you to a list page. In case you have many entities they will be paginated.
 

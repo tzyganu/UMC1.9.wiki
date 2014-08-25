@@ -5,7 +5,7 @@ You can still get a copy of it from [here](http://www.techflirt.com/download/mod
 If you are a magento beginner I suggest you use that until you get familiarized with how it works. Using UMC as a magento beginner can become overwhelming.  
 
 I've used that a long time ago when I started working with Magento and learned a lot from it.  
-But as the needs became bigger and bigger I found the need to take it up notch.  
+But as the needs became bigger and bigger I had to take it up notch.  
 
 The concept is similar to that module creator.  
 It has some sample files with placeholders and based on the user input, those placeholders are replaced with the real values and the module files are generated.  

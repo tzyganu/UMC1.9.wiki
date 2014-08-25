@@ -32,6 +32,7 @@
      10. [API](api)
      11. [Widgets](widgets)
      12. [Comments](comments)
+     13. [Translation](translation)
 6. [Created extensions](created-extensions)
 7. [Concept](concept)
 8. [Issues & Support](issues)

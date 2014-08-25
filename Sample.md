@@ -12,6 +12,7 @@ For the purpose of this sample, I used 3 entities.
    * Teaser - short description
    * Content - article content
    * Publication date.
+   * Image - an image for the article
  * Section - an EAV tree behaving structure. It will allow you to group articles.  You will be able to link products and categories to sections.
    * Name - the section name
    * Description - description of section.

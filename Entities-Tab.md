@@ -11,7 +11,7 @@ Clicking on `Add entity` will add a section in the tab like the image below:
 <img src="http://i.imgur.com/N2g2YAc.png" alt="entity" />
 
 The section contains 6 collapsible fieldsets. They are grouped like that for a better user experience.  
-If you decide you don't need the entity, or added by mistake, you can use the `Remove entity` button at the top right cornet
+If you decide you don't need the entity, or added by mistake, you can use the `Remove entity` button at the top right corner
 
 1. [Name settings](entity-name-settings)
 2. [Backend settings](entity-backend-settings)

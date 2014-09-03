@@ -1,4 +1,4 @@
-1. [Getting started](wiki/getting-started)
+1. [Getting started](getting-started)
 2. [Compatibility](wiki/compatibility)
 3. [Installation](wiki/install)
 4. [Features](wiki/features)

@@ -10,3 +10,4 @@ My special thanks for the people that helped me make UMC better.
 |[@access3000](https://github.com/access3000)|Thanks for the free testing and the submitted issues. I would have never found them.|
 |[@greenwellness](https://github.com/greenwellness)|Thanks for the free testing and good ideas.|
 |[@mannersd](https://twitter.com/mannersd)|Thanks for showing me how to create correct links to category edit pages|
+|[@ahmed90](https://github.com/ahmed90)|Thanks the help with the category relation for entities.|

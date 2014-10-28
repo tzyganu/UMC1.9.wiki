@@ -1,5 +1,11 @@
 # Release Notes
 
+**Release Notes 1.9.4.2 - 2014-10-28**
+
+|Type|Label|Comment|
+|----|-----|-------|
+|Bug fix|Many to many category relation does not always work|<a href="https://github.com/tzyganu/UMC1.9/issues/51" target="_blank">#51</a>|
+
 **Release Notes 1.9.4.1 - 2014-08-27**
 
 |Type|Label|Comment|

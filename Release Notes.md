@@ -1,5 +1,11 @@
 # Release Notes
 
+**Release Notes 1.9.4.3 - 2014-10-28**
+
+|Type|Label|Comment|
+|----|-----|-------|
+|Bug fix|Many to many category relation - controller not created|<a href="https://github.com/tzyganu/UMC1.9/issues/52" target="_blank">#52</a>|
+
 **Release Notes 1.9.4.2 - 2014-10-28**
 
 |Type|Label|Comment|

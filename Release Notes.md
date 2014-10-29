@@ -1,5 +1,11 @@
 # Release Notes
 
+**Release Notes 1.9.4.4 - 2014-10-29**
+
+|Type|Label|Comment|
+|----|-----|-------|
+|Bug fix|Layout file not generated correctly for links with category|<a href="https://github.com/tzyganu/UMC1.9/issues/53" target="_blank">#53</a>|
+
 **Release Notes 1.9.4.3 - 2014-10-28**
 
 |Type|Label|Comment|

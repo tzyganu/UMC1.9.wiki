@@ -1,5 +1,18 @@
 # Release Notes
 
+**Release Notes 1.9.5.0 - 2014-12-19**
+
+|Type|Label|Comment|
+|----|-----|-------|
+|Improvement|Cleaned up the UMC code and the generated code| Now all files (almost) follow the zend coding standards.|
+|Improvement|Stick to CGL|<a href="https://github.com/tzyganu/UMC1.9/issues/68" target="_blank">#68</a>|
+|Feature|Support for signed int attributes/fields|<a href="https://github.com/tzyganu/UMC1.9/issues/43" target="_blank">#43</a>|
+|Feature|Suport for modman file|<a href="https://github.com/tzyganu/UMC1.9/issues/64" target="_blank">#64</a> - The modman file is generated in `var/modulecreator/package/Namespace_Module/`|
+|Bug Fix|Removed calls to deprecated method `htmlEscape`|<a href="https://github.com/tzyganu/UMC1.9/issues/66" target="_blank">#66</a>|
+|Feature|Support for canonical URL in generated module|<a href="https://github.com/tzyganu/UMC1.9/issues/69" target="_blank">#69</a>|
+|Bug Fix|Fixed wrong display of multiselect attribute on frontend|Multiselect attribute values were not displayed correctly on frontend|
+|Bug Fix|Fixed 2 status fields generated in the setup file|<a href="https://github.com/tzyganu/UMC1.9/issues/73" target="_blank">#73</a>|
+
 **Release Notes 1.9.4.4 - 2014-10-29**
 
 |Type|Label|Comment|

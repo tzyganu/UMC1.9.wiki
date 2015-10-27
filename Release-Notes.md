@@ -1,5 +1,14 @@
 # Release Notes
 
+**Release Notes 1.9.6.0 - 2014-12-19**
+
+|Type|Label|Comment|
+|----|-----|-------|
+|Improvement|No new line on some source files|Some of the source files don't end with an empty new line|
+|Bug fix|"Template" should not be allowed as attribute name or entity name|#82|
+|Bug fix|Labels and notes were not escaped|#105|
+|Improvement|Added client side validation to module name and namespace 	#103|
+
 **Release Notes 1.9.5.0 - 2014-12-19**
 
 |Type|Label|Comment|

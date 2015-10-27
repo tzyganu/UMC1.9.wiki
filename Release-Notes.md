@@ -5,9 +5,9 @@
 |Type|Label|Comment|
 |----|-----|-------|
 |Improvement|No new line on some source files|Some of the source files don't end with an empty new line|
-|Bug fix|"Template" should not be allowed as attribute name or entity name|#82|
-|Bug fix|Labels and notes were not escaped|#105|
-|Improvement|Added client side validation to module name and namespace 	#103|
+|Bug fix|"Template" should not be allowed as attribute name or entity name|[#82](https://github.com/tzyganu/UMC1.9/issues/82)|
+|Bug fix|Labels and notes were not escaped|[#105](https://github.com/tzyganu/UMC1.9/issues/105)|
+|Improvement|Added client side validation to module name and namespace|[#103](https://github.com/tzyganu/UMC1.9/issues/103)|
 
 **Release Notes 1.9.5.0 - 2014-12-19**
 

@@ -1,6 +1,6 @@
 # Release Notes
 
-**Release Notes 1.9.6.0 - 2014-12-19**
+**Release Notes 1.9.6.0 - 2015-10-27**
 
 |Type|Label|Comment|
 |----|-----|-------|
